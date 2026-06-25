@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenLink Employee Spotlight</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: white;
+            color: #333;
+        }
+        
+        .container {
+            padding: 20px;
+        }
+        
+        h1 {
+            font-size: 18px;
+            font-weight: bold;
+            margin: 0 0 20px;
+            color: #1B4F8A;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        
+        .card {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .photo {
+            height: 140px;
+            background: linear-gradient(135deg, #1B4F8A, #2E75B6);
+        }
+        
+        .content {
+            padding: 16px;
+        }
+        
+        h2 {
+            font-size: 14px;
+            font-weight: bold;
+            margin: 0 0 4px;
+            color: #333;
+        }
+        
+        .role {
+            font-size: 12px;
+            color: #999;
+            margin: 0 0 10px;
+        }
+        
+        .bio {
+            font-size: 12px;
+            color: #555;
+            margin: 0 0 10px;
+            line-height: 1.5;
+        }
+        
+        .facts {
+            font-size: 11px;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>👥 Employee Spotlight</h1>
+        
+        <div class="grid">
+            <div class="card">
+                <div class="photo"></div>
+                <div class="content">
+                    <h2>Sarah Jenkins</h2>
+                    <p class="role">T-Lines Scheduler • Nevada</p>
+                    <p class="bio">Leading schedule coordination across all segments with precision and positivity.</p>
+                    <p class="facts"><strong>Hobby:</strong> Rock climbing • <strong>Fun fact:</strong> Lived in 5 countries</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="photo" style="background: linear-gradient(135deg, #4a7c5a, #2E75B6);"></div>
+                <div class="content">
+                    <h2>Marcus Rivera</h2>
+                    <p class="role">Substation PM • Arizona</p>
+                    <p class="bio">Managing construction logistics with attention to detail and strong relationships.</p>
+                    <p class="facts"><strong>Hobby:</strong> Woodworking • <strong>Fun fact:</strong> Built own kitchen cabinets</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="photo" style="background: linear-gradient(135deg, #5a3a6a, #7a4a8a);"></div>
+                <div class="content">
+                    <h2>Elena Chen</h2>
+                    <p class="role">Telecom Scheduler • Oregon</p>
+                    <p class="bio">Coordinating fiber routes and infrastructure timing across the program.</p>
+                    <p class="facts"><strong>Hobby:</strong> Photography • <strong>Fun fact:</strong> Visited 42 national parks</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
